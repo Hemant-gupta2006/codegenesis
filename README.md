@@ -1,0 +1,2 @@
+# codegenesis
+"A starter repository demonstrating version control fundamentals and hands-on Git practice."
